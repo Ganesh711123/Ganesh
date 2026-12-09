@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+phishing_model.joblib
+.pytest_cache/
